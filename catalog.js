@@ -180,7 +180,7 @@ window.BIO = {
     despedida: "Qualquer dúvida é só me chamar aqui, {nome}. Rumo à farda! 🚔",
     opcoes: [
       { v: "PC_AM", t: "PC-AM · Polícia Civil do Amazonas", destino: "live_pcam" },    // 30/11: página da sala secreta (antes: black_pcam; antes: grupo_pcam)
-      { v: "PRF",   t: "PRF · Polícia Rodoviária Federal",  destino: "web_prfblack" },  // 30/11: webinário prfblack (antes: web_prf2027; antes: grupo_prf)
+      { v: "PRF",   t: "PRF · Polícia Rodoviária Federal",  destino: "live_prf" },      // 30/11: página da sala secreta (ele não quer webinário na bio; antes: web_prfblack, web_prf2027, grupo_prf)
       // 25/11: Delegado tem pergunta extra. "sim" → grupo Preparação Delegado; "não" → WhatsApp da Anne.
       { v: "DELEGADO", t: "Delegado de Polícia", pergunta: {
           chave: "formado_direito",
@@ -220,6 +220,16 @@ window.BIO = {
         cta: "Assistir à aula da PRF",
         pitch: "{nome}, PRF é o terreno do Delta. Ele gravou uma aula mostrando as 3 chaves para ser aprovado na PRF começando agora. Assista:",
         url: "https://fabiomsam-cloud.github.io/sou-webinario-52b91323/?w=prf2027",
+      },
+      // 30/11/2026 (pedido do Fábio: "nesse link da BIO não quero que direcione para webinário"): PRF vai para a
+      // página de inscrição da live "Sala Secreta PRF" (cadastro → grupo de estudos). web_prfblack e web_prf2027 ficam guardados.
+      live_prf: {
+        tag: "SEU PRÓXIMO PASSO",
+        titulo: "Sala Secreta PRF · ao vivo com o Delta",
+        desc: "Segunda, 30/11, às 20h de Brasília, o Delta abre ao vivo a sala secreta sobre o concurso da PRF.",
+        cta: "Garantir meu acesso à sala secreta",
+        pitch: "{nome}, PRF é o terreno do Delta. Ele abre a sala secreta da PRF na segunda, 30/11, às 20h de Brasília. O link sai só no grupo. Garanta o seu acesso:",
+        url: "https://revolucaodoestudo.com.br/live-prf/",
       },
       // 30/11/2026 (pedido do Fábio): PRF vai para o webinário "PRF: como estudar para o maior concurso da história"
       // (prfblack; no fim da aula a Anne entrega os mapas mentais). O destino web_prf2027 fica guardado acima.
