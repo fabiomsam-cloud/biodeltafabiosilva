@@ -179,7 +179,7 @@ window.BIO = {
     perguntaFarda: "Prazer, {nome}! Qual é o seu concurso?",
     despedida: "Qualquer dúvida é só me chamar aqui, {nome}. Rumo à farda! 🚔",
     opcoes: [
-      { v: "PC_AM", t: "PC-AM · Polícia Civil do Amazonas", destino: "black_pcam" },   // 24/11: página da Black (antes: grupo_pcam)
+      { v: "PC_AM", t: "PC-AM · Polícia Civil do Amazonas", destino: "live_pcam" },    // 30/11: página da sala secreta (antes: black_pcam; antes: grupo_pcam)
       { v: "PRF",   t: "PRF · Polícia Rodoviária Federal",  destino: "web_prfblack" },  // 30/11: webinário prfblack (antes: web_prf2027; antes: grupo_prf)
       // 25/11: Delegado tem pergunta extra. "sim" → grupo Preparação Delegado; "não" → WhatsApp da Anne.
       { v: "DELEGADO", t: "Delegado de Polícia", pergunta: {
@@ -192,6 +192,16 @@ window.BIO = {
       } },
     ],
     destinos: {
+      // 30/11/2026 (pedido do Fábio): PC-AM vai para a página de inscrição da live "Sala Secreta PC-AM"
+      // (cadastro → grupo de estudos, onde sai o link do YouTube). Passada a live, voltar para black_pcam.
+      live_pcam: {
+        tag: "SEU PRÓXIMO PASSO",
+        titulo: "Sala Secreta PC-AM · ao vivo com o Delta",
+        desc: "Segunda, 30/11, às 20h de Manaus (21h de Brasília), o Delta abre ao vivo a sala secreta sobre o concurso da Polícia Civil do Amazonas.",
+        cta: "Garantir meu acesso à sala secreta",
+        pitch: "{nome}, o Delta abre a sala secreta da PC-AM na segunda, 30/11, às 20h de Manaus (21h de Brasília). O link sai só no grupo. Garanta o seu acesso:",
+        url: "https://revolucaodoestudo.com.br/live-pcam/",
+      },
       // 24/11/2026 (pedido do Fábio): PC-AM vai para a página da Black (turma de fundadores) em vez do grupo.
       // Grupo antigo, se precisar voltar: https://sndflw.com/i/vJIPvsikXTORq2HAVA8Z
       black_pcam: {
