@@ -180,7 +180,7 @@ window.BIO = {
     despedida: "Qualquer dúvida é só me chamar aqui, {nome}. Rumo à farda! 🚔",
     opcoes: [
       { v: "PC_AM", t: "PC-AM · Polícia Civil do Amazonas", destino: "black_pcam" },   // 24/11: página da Black (antes: grupo_pcam)
-      { v: "PRF",   t: "PRF · Polícia Rodoviária Federal",  destino: "web_prf2027" },   // 25/11: webinário da Black (antes: grupo_prf)
+      { v: "PRF",   t: "PRF · Polícia Rodoviária Federal",  destino: "web_prfblack" },  // 30/11: webinário prfblack (antes: web_prf2027; antes: grupo_prf)
       // 25/11: Delegado tem pergunta extra. "sim" → grupo Preparação Delegado; "não" → WhatsApp da Anne.
       { v: "DELEGADO", t: "Delegado de Polícia", pergunta: {
           chave: "formado_direito",
@@ -210,6 +210,16 @@ window.BIO = {
         cta: "Assistir à aula da PRF",
         pitch: "{nome}, PRF é o terreno do Delta. Ele gravou uma aula mostrando as 3 chaves para ser aprovado na PRF começando agora. Assista:",
         url: "https://fabiomsam-cloud.github.io/sou-webinario-52b91323/?w=prf2027",
+      },
+      // 30/11/2026 (pedido do Fábio): PRF vai para o webinário "PRF: como estudar para o maior concurso da história"
+      // (prfblack; no fim da aula a Anne entrega os mapas mentais). O destino web_prf2027 fica guardado acima.
+      web_prfblack: {
+        tag: "SEU PRÓXIMO PASSO",
+        titulo: "Aula PRF · Como estudar para o maior concurso da história",
+        desc: "Aula do Delta mostrando como estudar para a PRF. No fim da aula, você recebe os mapas mentais da PRF.",
+        cta: "Assistir à aula da PRF",
+        pitch: "{nome}, PRF é o terreno do Delta. Ele gravou uma aula mostrando como estudar para o maior concurso da história da PRF. Assista:",
+        url: "https://fabiomsam-cloud.github.io/sou-webinario-52b91323/?w=prfblack",
       },
       // 25/11/2026: grupo PREPARAÇÃO DELEGADO na Sendflow (só para quem é formado em Direito).
       grupo_delegado: {
